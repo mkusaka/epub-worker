@@ -36,7 +36,7 @@
     "use-debounce": "^10.0.6"
   },
   "devDependencies": {
-    "@cloudflare/vite-plugin": "1.72.1",
+    "@cloudflare/vite-plugin": "1.72.2",
     "@rolldown/plugin-babel": "0.3.2",
     "@types/node": "26.6.12",
     "@types/react": "19.3.3",
